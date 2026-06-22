@@ -1,0 +1,7 @@
+.history/
+RTK_GPS_Board_Rev0-backups/
+
+*.kicad_prl
+
+Thumbs.db
+.DS_Store

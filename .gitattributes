@@ -1,0 +1,15 @@
+*.step binary
+*.STEP binary
+*.stp binary
+*.STP binary
+*.pdf binary
+*.PDF binary
+*.zip binary
+*.ZIP binary
+*.sldasm binary
+*.SLDASM binary
+*.sldprt binary
+*.SLDPRT binary
+*.png binary
+*.jpg binary
+*.jpeg binary
