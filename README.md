@@ -4,7 +4,7 @@ This repo is a work in progress and is currently being updated.
 
 Open source RTK GPS board for agricultural applications.  LC29HEA GNSS reciever, E22 -900m33s LoRa Radio, 1x RS232 Out, 1x RS232 In, 2x CAN Trasncievers.
 
-All CAD files are available to manufacture boards on your own.  Cost per board is around $125.  Boards are capable of functioning as RTK base stations or mobile RTK recievers, depending on the firmware deployed.
+All CAD files are available to manufacture boards on your own.  Cost per board is around $125 to have manufactured by JLCPCB.  Boards are capable of functioning as RTK base stations or mobile RTK recievers, depending on the firmware deployed.
 
 <img width="911" height="785" alt="Screenshot 2026-06-21 211919" src="https://github.com/user-attachments/assets/204e29fb-03b9-434e-afb7-65ec670c5dd8" />
 
